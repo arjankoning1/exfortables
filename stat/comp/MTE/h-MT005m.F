@@ -2,7 +2,7 @@
 #   title: F per energy bin for (h,x)m
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-08-30
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # reaction: 
 #   type: (h,x)m
