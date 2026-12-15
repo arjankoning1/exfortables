@@ -2,7 +2,7 @@
 #   title: F per energy bin for (n,p_00)
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # reaction: 
 #   type: (n,p_00)

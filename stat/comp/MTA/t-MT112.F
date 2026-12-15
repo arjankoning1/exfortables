@@ -2,17 +2,17 @@
 #   title: F per nuclide for (t,pa)
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # reaction: 
 #   type: (t,pa)
 #   ENDF_MF: 3
 #   ENDF_MT: 112
 #   parameters: 
-#     Number of sets: 1
-#     Number of points: 2
+#     Number of sets: 0
+#     Number of points: 0
 #     F for TALYS:  0.000000E+00
-#     F for tendl.2025:  2.121222E+00
+#     F for tendl.2025:  0.000000E+00
 #     F for endfb8.1:  0.000000E+00
 #     F for jeff4.0:  0.000000E+00
 #     F for jendl5.0:  0.000000E+00
@@ -23,7 +23,6 @@
 #     type: F
 #   datablock: 
 #     columns: 13
-#     entries: 1
+#     entries: 0
 ##       Z              A             iso           TALYS       tendl.2025      endfb8.1        jeff4.0       jendl5.0       cendl3.2       eaf.2010       irdff2.0         sets          points
 ##      []             []             []             []             []             []             []             []             []             []             []             []             []
-        5             10             -1             0.000000       2.121222       0.000000       0.000000       0.000000       0.000000       0.000000       0.000000           1              2

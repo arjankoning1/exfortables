@@ -2,7 +2,7 @@
 #   title: F per nuclide for (h,2p)g
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # reaction: 
 #   type: (h,2p)g
@@ -23,6 +23,6 @@
 #     type: F
 #   datablock: 
 #     columns: 13
-#     entries: 6
+#     entries: 0
 ##       Z              A             iso           TALYS       tendl.2025      endfb8.1        jeff4.0       jendl5.0       cendl3.2       eaf.2010       irdff2.0         sets          points
 ##      []             []             []             []             []             []             []             []             []             []             []             []             []

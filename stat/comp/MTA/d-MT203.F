@@ -2,7 +2,7 @@
 #   title: F per nuclide for (d,xp)
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # reaction: 
 #   type: (d,xp)
