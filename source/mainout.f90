@@ -5,7 +5,7 @@ subroutine mainout
 !
 ! Revision    Date      Author      Quality  Description
 ! ======================================================
-!    1     2026-05-12   A.J. Koning    A     Original code
+!    1     2026-12-30   A.J. Koning    A     Original code
 !-----------------------------------------------------------------------------------------------------------------------------------
 !
 ! *** Use data from other modules
@@ -45,7 +45,7 @@ subroutine mainout
 !
   subdir = 'stat/total/'
   open (unit = 2, status = 'unknown', file = subdir//'statistics')
-  write(2, '(/"    EXFORTABLES-2.23   (Version: May 12, 2026)"/)')
+  write(2, '(/"    EXFORTABLES-2.3 (Version: December 30, 2026)"/)')
   write(2, '(" Copyright (C) 2026  A.J. Koning"/)')
 !
 ! ***************************** Write main statistics ******************
