@@ -4,11 +4,11 @@ program exfortables
 ! Purpose   : Translate EXFOR database into x-y tables
 !
 ! Author    : Arjan Koning
-! 2026-05-12: Current revision
+! 2026-12-30: Current revision
 !-----------------------------------------------------------------------------------------------------------------------------------
 !
 !   |-------------------------------------------------------|
-!   |                 EXFORTABLES-2.23                      |
+!   |                 EXFORTABLES-2.3                       |
 !   |                 Arjan Koning                          |
 !   |                                                       |
 !   | Email: A.Koning@@iaea.org                             |
