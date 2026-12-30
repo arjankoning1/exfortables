@@ -2,7 +2,7 @@
 #   title: F per nuclide for (a,3na)
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-30
 #   format: YANDF-0.4
 # reaction: 
 #   type: (a,3na)

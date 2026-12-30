@@ -2,7 +2,7 @@
 #   title: F per nuclide for (t,n')
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-30
 #   format: YANDF-0.4
 # reaction: 
 #   type: (t,n')

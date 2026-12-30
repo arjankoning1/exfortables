@@ -2,7 +2,7 @@
 #   title: F per nucleus summed over all reactions for helium-3
 #   source: EXFOR
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-30
 #   format: YANDF-0.4
 #   quantity: 
 #     type: F
